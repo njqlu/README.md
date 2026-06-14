@@ -92,7 +92,7 @@ CXO-level talent visualization platform. Planner–researcher multi-agent loop w
 <tr>
 <td width="50%" valign="top">
 
-### 🤟 [SignToRead](https://github.com/mj06879) *(Best FYP 2024)*
+### 🤟 [SignToRead](https://link.springer.com/article/10.1007/s10209-024-01185-0) *(Best FYP 2024)*
 LLM-powered MERN app translating English → **Pakistan Sign Language (PSL)** gloss with sign video generation. Fine-tuned T5, BART, and LLaMA2. Supports 300,000+ deaf individuals in Pakistan. **Published in Springer UAIS.**
 
 **Stack:** `T5` `BART` `LLaMA2` `React` `Node.js` `MongoDB`
