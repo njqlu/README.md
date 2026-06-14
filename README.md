@@ -19,34 +19,42 @@
 
 ## 🧠 About Me
 
-Lead AI Engineer at **QLU.ai**, where I architect and ship production-grade AI systems — agentic pipelines, Hybrid RAG, Voice AI, and multi-tenant backends. Two years of turning LLM research into things that actually run at scale.
+Lead AI Engineer at **QLU.ai**, architecting and shipping production-grade AI systems — agentic pipelines, Hybrid RAG, Voice AI, and multi-tenant backends. Two years of turning LLM research into things that actually run at scale.
 
 - 🔭 Currently building a **multi-agent Hybrid RAG system** (BM25 + dense vector + agentic orchestration)
 - 👥 Leading and mentoring a team of 2 AI engineers
 - 📄 Published researcher — **Springer Nature** (UAIS) + **IEEE ICACS**
 - 🎓 CS grad, Habib University — Dean's List, Full Merit Scholarship (3.67 GPA)
-- 🏆 Best FYP Award · Best Oral Presentation (DURS 2024) · ICPC Champion (2023)
+- 🏆 Best FYP Award · Best Oral Presentation DURS 2024 · ICPC Champion 2023
+
+> 💼 **Note on my GitHub activity:** I work across two accounts. Production AI work (Hybrid RAG, Voice AI, Agentic Pipelines) lives in private repos under the **QLU.ai org** on this account (`njqlu`) — 678 contributions in the last year. University & personal projects are on my earlier account **[@mj06879](https://github.com/mj06879)**.
 
 ---
 
 ## 🚀 Systems I've Shipped
+
+> 🔒 Production systems below are in private repos at QLU.ai. Links point to related public research or documentation where available.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🔍 Multi-Agent Hybrid RAG
-Production pipeline combining **Qdrant** dense retrieval + **ElasticSearch BM25** sparse search with an agentic orchestration layer — router → retrieval → synthesis → validation agents. Query expansion and re-ranking for high-precision enterprise information retrieval.
+Production pipeline combining **Qdrant** dense retrieval + **ElasticSearch BM25** with an agentic orchestration layer — router → retrieval → synthesis → validation agents. Query expansion and re-ranking for high-precision enterprise information retrieval.
 
 **Stack:** `LangGraph` `Qdrant` `ElasticSearch` `Postgres` `Clickhouse` `FastAPI`
+
+🔒 *Private — QLU.ai*
 
 </td>
 <td width="50%" valign="top">
 
 ### 📞 AI Voice Calling System (Dialer)
-Real-time agentic calling system with **live suggestion, analysis, and research agents** during calls. Integrated Twilio + ASR (Whisper, Deepgram, AssemblyAI) + TTS (Coqui, Bark). Post-call analytics pipeline for structured insight extraction.
+Real-time agentic calling system with **live suggestion, analysis, and research agents** during calls. Twilio + ASR (Whisper, Deepgram, AssemblyAI) + TTS (Coqui, Bark). Post-call analytics for structured insight extraction.
 
 **Stack:** `Twilio` `Whisper` `Deepgram` `AssemblyAI` `LangChain` `FastAPI`
+
+🔒 *Private — QLU.ai*
 
 </td>
 </tr>
@@ -54,9 +62,11 @@ Real-time agentic calling system with **live suggestion, analysis, and research 
 <td width="50%" valign="top">
 
 ### 🗂️ Executive JD Generation Agent
-Multi-agent system using **LangChain + AutoGen** generating 15–20 page structured executive job descriptions complete with org charts, market research, and leadership expectations. Replaced a fully manual process.
+Multi-agent system using **LangChain + AutoGen** generating 15–20 page structured executive job descriptions with org charts, market research, and leadership expectations — replacing a fully manual process.
 
 **Stack:** `LangChain` `AutoGen` `LangGraph` `OpenAI` `Anthropic` `FastAPI`
+
+🔒 *Private — QLU.ai*
 
 </td>
 <td width="50%" valign="top">
@@ -66,23 +76,52 @@ CXO-level talent visualization platform. Planner–researcher multi-agent loop w
 
 **Stack:** `Qdrant` `Playwright` `crawl4ai` `LangGraph` `Postgres` `Streamlit`
 
+🔒 *Private — QLU.ai*
+
 </td>
 </tr>
+</table>
+
+---
+
+## 🎓 Open Source & Research Projects
+
+> These live on my university account **[@mj06879](https://github.com/mj06879)** — built during my CS degree at Habib University.
+
+<table>
 <tr>
 <td width="50%" valign="top">
 
-### 🤟 SignToRead *(Best FYP 2024)*
-LLM-powered MERN app translating English → **Pakistan Sign Language (PSL)** gloss with sign video generation. Fine-tuned T5, BART, and LLaMA2 with disambiguation logic. Supports 300,000+ deaf individuals in Pakistan. Published in **Springer UAIS**.
+### 🤟 [SignToRead](https://github.com/mj06879) *(Best FYP 2024)*
+LLM-powered MERN app translating English → **Pakistan Sign Language (PSL)** gloss with sign video generation. Fine-tuned T5, BART, and LLaMA2. Supports 300,000+ deaf individuals in Pakistan. **Published in Springer UAIS.**
 
 **Stack:** `T5` `BART` `LLaMA2` `React` `Node.js` `MongoDB`
 
 </td>
 <td width="50%" valign="top">
 
-### 🚕 AI Taxi *(RL Agent)*
-Reinforcement learning agent on OpenAI Gym's **Taxi-v3** using Q-learning with custom reward shaping. Part of broader RL research at Habib University using OpenAI SpinningUp and Gymnasium.
+### 🚕 [RL on Taxi-v3](https://github.com/mj06879/Reinforement-Learning-on-Taxi-Problem)
+Q-learning agent on OpenAI Gym's Taxi-v3 with custom reward shaping. Part of broader RL research using OpenAI SpinningUp and Gymnasium at Habib University.
 
-**Stack:** `Python` `OpenAI Gym` `SpinningUp` `Q-Learning`
+**Stack:** `Python` `OpenAI Gym` `Q-Learning` `SpinningUp`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🗺️ [TSP — GA · ACO · SARSA · Q-Learning](https://github.com/mj06879/TSP-using-GA-ACO-SARSA-Q_leanring)
+Solving the Travelling Salesman Problem using four different AI techniques — Genetic Algorithm, Ant Colony Optimization, SARSA, and Q-Learning — with comparative benchmarking.
+
+**Stack:** `Python` `Genetic Algorithm` `ACO` `RL`
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 [AI Assignments](https://github.com/mj06879/AI-CS-351-Assignments)
+Search algorithms, constraint satisfaction, adversarial search, and classical AI coursework implementations from CS-351 at Habib University.
+
+**Stack:** `Python` `Search Algorithms` `CSP` `Game Theory`
 
 </td>
 </tr>
@@ -131,6 +170,29 @@ Reinforcement learning agent on OpenAI Gym's **Taxi-v3** using Q-learning with c
 
 ---
 
+## 📊 GitHub Activity
+
+<div align="center">
+
+> 🔒 678 contributions in the last year — mostly private commits to QLU.ai production repos.
+> University & personal projects live at **[@mj06879](https://github.com/mj06879)**.
+
+<br/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=njqlu&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=6366f1&icon_color=6366f1&text_color=c9d1d9"/>
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=njqlu&theme=tokyonight&hide_border=true&background=0d1117&ring=6366f1&fire=6366f1&currStreakLabel=6366f1" />
+
+<br/>
+
+<sub>Stats include private repo contributions · Language breakdown skewed by public repos only</sub>
+
+</div>
+
+---
+
 ## 📚 Publications
 
 <table>
@@ -166,3 +228,13 @@ Ensemble ML models on authentic Arabic phoneme dataset. Classification accuracy:
 | 2020 | 🎓 HU TOPS Full Scholarship — 100% Merit-based, Habib University |
 | 2020 | 📚 Meritorious Academic Award — 7th Citywide in HSC |
 | 2018 | ⭐ Excellence Award — 90%+ in SSC Board Exams |
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6366f1&height=100&section=footer&animation=fadeIn" />
+
+*Always up for a conversation if you're building something real with AI.*
+
+</div>
